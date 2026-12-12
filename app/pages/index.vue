@@ -429,6 +429,51 @@ const { data: promo } = await useAsyncData("home-middle", async () => {
         </div>
       </section>
 
+      <template v-for="collection in home.collections">
+        <section class="py-12 bg-white">
+          <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between mb-6">
+              <div class="block">
+                <h2
+                  class="text-xl font-black uppercase tracking-wide text-gray-900"
+                >
+                  {{ collection.title }}
+                </h2>
+                <span class="text-sm text-body">
+                  {{ collection.description }}
+                </span>
+              </div>
+              <a
+                :href="`/shop`"
+                class="text-red-600 text-sm font-semibold flex items-center gap-1 hover:underline"
+              >
+                View All
+                <UIcon name="i-lucide-arrow-right" class="size-5" />
+              </a>
+            </div>
+
+            <div v-if="collection.products.length">
+              <UCarousel
+                v-slot="{ item }"
+                :items="collection.products"
+                loop
+                wheel-gestures
+                :autoplay="{ delay: 2500 }"
+                :ui="{
+                  item: 'basis-1/2 md:basis-1/3 lg:basis-1/5',
+                }"
+              >
+                <ProductCard :product="item" />
+              </UCarousel>
+            </div>
+
+            <div v-else class="p-8 text-center text-sm text-gray-500">
+              No products found in this collection.
+            </div>
+          </div>
+        </section>
+      </template>
+
       <section class="bg-accent py-8">
         <div
           class="max-w-7xl mx-auto px-4 flex flex-col items-center justify-between gap-8 lg:flex-row"

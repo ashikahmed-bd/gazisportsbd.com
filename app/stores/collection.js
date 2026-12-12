@@ -4,6 +4,7 @@ export const useCollectionStore = defineStore("collection", {
     errors: [],
     collections: [],
     collection: null,
+    products: [],
   }),
 
   getters: {},
@@ -72,6 +73,47 @@ export const useCollectionStore = defineStore("collection", {
         const response = await $api(`/api/v1/collections/${id}`, {
           method: "DELETE",
         });
+        return response;
+      } catch (error) {
+        this.errors = error?.response;
+        throw error;
+      }
+    },
+
+    async getCollectionProducts(id) {
+      const { $api } = useNuxtApp();
+      try {
+        return await $api(`/api/v1/collections/${id}/products`);
+      } catch (error) {
+        this.errors = error?.response;
+        throw error;
+      }
+    },
+
+    async addProduct(id, product) {
+      const { $api } = useNuxtApp();
+      try {
+        const response = await $api(`/api/v1/collections/${id}/products`, {
+          method: "POST",
+          body: { product_id: product.id },
+        });
+        this.products = response;
+        return response;
+      } catch (error) {
+        this.errors = error?.response;
+        throw error;
+      }
+    },
+
+    async removeProduct(id, product) {
+      const { $api } = useNuxtApp();
+      try {
+        const response = await $api(
+          `/api/v1/collections/${id}/products/${product.id}`,
+          {
+            method: "DELETE",
+          },
+        );
         return response;
       } catch (error) {
         this.errors = error?.response;
