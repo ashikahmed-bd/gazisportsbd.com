@@ -120,5 +120,16 @@ export const useCollectionStore = defineStore("collection", {
         throw error;
       }
     },
+
+    async getCollectionBySlug(slug) {
+      const { $api } = useNuxtApp();
+      try {
+        const response = await $api(`/api/collections/${slug}`);
+        return response;
+      } catch (error) {
+        this.errors = error?.response;
+        throw error;
+      }
+    },
   },
 });
