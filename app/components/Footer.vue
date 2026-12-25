@@ -212,22 +212,22 @@ const socials = [
         </p>
 
         <div class="flex flex-wrap items-center gap-2">
-          <NuxtImg
+          <img
             src="/logo/bkash.png"
             alt="bKash"
             class="h-8 rounded border bg-white p-1"
           />
-          <NuxtImg
+          <img
             src="/logo/nagad.png"
             alt="Nagad"
             class="h-8 rounded border bg-white p-1"
           />
-          <NuxtImg
+          <img
             src="/logo/visa.png"
             alt="Visa"
             class="h-8 rounded border bg-white p-1"
           />
-          <NuxtImg
+          <img
             src="/logo/mastercard.png"
             alt="MasterCard"
             class="h-8 rounded border bg-white p-1"
