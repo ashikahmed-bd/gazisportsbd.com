@@ -1,5 +1,6 @@
 <script setup>
 const settings = useSettings();
+const config = useRuntimeConfig();
 
 const quickLinks = [
   { name: "Home", to: "/" },
@@ -15,17 +16,6 @@ const customerLinks = [
   { name: "Return & Refund", to: "/return-policy" },
   { name: "Privacy Policy", to: "/privacy-policy" },
   { name: "Terms & Conditions", to: "/terms" },
-];
-
-const socials = [
-  {
-    icon: "i-simple-icons-facebook",
-    url: "https://www.facebook.com/share/19AcrviF4q/",
-  },
-  {
-    icon: "i-simple-icons-instagram",
-    url: "https://www.instagram.com/omarfarukomi_500",
-  },
 ];
 </script>
 
@@ -213,22 +203,22 @@ const socials = [
 
         <div class="flex flex-wrap items-center gap-2">
           <img
-            src="/logo/bkash.png"
+            :src="`${config.public.siteUrl}/logo/bkash.png`"
             alt="bKash"
             class="h-8 rounded border bg-white p-1"
           />
           <img
-            src="/logo/nagad.png"
+            :src="`${config.public.siteUrl}/logo/nagad.png`"
             alt="Nagad"
             class="h-8 rounded border bg-white p-1"
           />
           <img
-            src="/logo/visa.png"
+            :src="`${config.public.siteUrl}/logo/visa.png`"
             alt="Visa"
             class="h-8 rounded border bg-white p-1"
           />
           <img
-            src="/logo/mastercard.png"
+            :src="`${config.public.siteUrl}/logo/mastercard.png`"
             alt="MasterCard"
             class="h-8 rounded border bg-white p-1"
           />
