@@ -180,40 +180,6 @@ const { data: promo } = await useAsyncData("home-middle", async () => {
         </div>
       </section>
 
-      <section class="bg-white py-6">
-        <div class="max-w-7xl mx-auto px-4">
-          <div class="mb-6 flex items-center justify-between">
-            <h2
-              class="text-xl font-black uppercase tracking-wide text-gray-900"
-            >
-              Featured Jerseys
-            </h2>
-
-            <NuxtLink
-              to="/shop"
-              class="flex items-center gap-1 text-sm font-semibold text-primary transition hover:underline"
-            >
-              View All
-
-              <UIcon name="i-lucide-chevron-right" class="h-4 w-4" />
-            </NuxtLink>
-          </div>
-
-          <UCarousel
-            v-slot="{ item }"
-            :items="home?.featured"
-            loop
-            wheel-gestures
-            :autoplay="{ delay: 2000 }"
-            :ui="{
-              item: 'basis-1/2 md:basis-1/3 lg:basis-1/5',
-            }"
-          >
-            <ProductCard :product="item" />
-          </UCarousel>
-        </div>
-      </section>
-
       <section v-if="promo" class="w-full">
         <div class="max-w-7xl mx-auto px-4">
           <NuxtLink
@@ -227,38 +193,6 @@ const { data: promo } = await useAsyncData("home-middle", async () => {
               loading="lazy"
             />
           </NuxtLink>
-        </div>
-      </section>
-
-      <section class="py-12 bg-white">
-        <div class="max-w-7xl mx-auto px-4">
-          <div class="flex items-center justify-between mb-6">
-            <h2
-              class="text-xl font-black uppercase tracking-wide text-gray-900"
-            >
-              Trending Now
-            </h2>
-            <a
-              href="/shop"
-              class="text-red-600 text-sm font-semibold flex items-center gap-1 hover:underline"
-            >
-              View All
-              <UIcon name="i-lucide-arrow-right" class="size-5" />
-            </a>
-          </div>
-
-          <UCarousel
-            v-slot="{ item }"
-            :items="home?.trending"
-            loop
-            wheel-gestures
-            :autoplay="{ delay: 2500 }"
-            :ui="{
-              item: 'basis-1/2 md:basis-1/3 lg:basis-1/5',
-            }"
-          >
-            <ProductCard :product="item" />
-          </UCarousel>
         </div>
       </section>
 

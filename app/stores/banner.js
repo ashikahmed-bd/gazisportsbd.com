@@ -3,7 +3,7 @@ export const useBannerStore = defineStore("banner", {
     loading: false,
     errors: [],
     banners: [],
-    banner: [],
+    banner: null,
   }),
 
   getters: {},

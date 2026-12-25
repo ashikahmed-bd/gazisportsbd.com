@@ -132,6 +132,15 @@ const authStore = useAuthStore();
             </NuxtLink>
 
             <NuxtLink
+              to="/admin/promotions"
+              active-class="bg-gray-100 text-primary font-medium"
+              class="flex items-center gap-3 rounded-lg px-3 py-2 hover:bg-gray-100"
+            >
+              <UIcon name="i-lucide-megaphone" class="h-5 w-5" />
+              Promotions
+            </NuxtLink>
+
+            <NuxtLink
               to="/admin/banners"
               active-class="bg-gray-100 text-primary font-medium"
               class="flex items-center gap-3 rounded-lg px-3 py-2 hover:bg-gray-100"

@@ -202,10 +202,10 @@ const socials = [
         <p class="text-sm text-gray-500">
           © {{ new Date().getFullYear() }} Gazi Sports. Developed by
           <a
-            href="https://www.ashikahmed.net/"
+            href="https://ashikahmed.net"
             target="_blank"
             rel="noopener noreferrer"
-            class="text-primary font-medium"
+            class="text-white font-medium"
           >
             Ashik Ahmed
           </a>
