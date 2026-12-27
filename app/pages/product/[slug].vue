@@ -51,6 +51,8 @@ const addToCart = async (product) => {
     quantity: Number(quantity.value),
     options: selectedAttributes,
   });
+
+  await cartStore.getItems();
 };
 
 const buyNow = async (product) => {
@@ -61,6 +63,7 @@ const buyNow = async (product) => {
     options: selectedAttributes,
   });
 
+  await cartStore.getItems();
   navigateTo("/checkout");
 };
 </script>
