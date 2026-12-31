@@ -197,7 +197,7 @@ const { data: promo } = await useAsyncData("home-middle", async () => {
       </section>
 
       <template v-for="collection in home.collections">
-        <section class="py-12 bg-white">
+        <section class="py-6 bg-white">
           <div class="max-w-7xl mx-auto px-4">
             <div class="flex items-center justify-between mb-6">
               <div class="block">
@@ -408,7 +408,7 @@ const { data: promo } = await useAsyncData("home-middle", async () => {
         </div>
       </section>
 
-      <section class="bg-accent py-8">
+      <section class="bg-accent py-6">
         <div
           class="max-w-7xl mx-auto px-4 flex flex-col items-center justify-between gap-8 lg:flex-row"
         >

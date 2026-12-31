@@ -32,7 +32,7 @@ defineProps({
 
       <span
         v-if="product.discount_percentage"
-        class="absolute top-3 left-3 rounded bg-red-500 px-2 py-1 text-[10px] font-semibold text-white"
+        class="absolute top-3 left-3 rounded bg-red-500 px-2 py-1 text-2xs font-semibold text-white"
       >
         -{{ product.discount_percentage }}%
       </span>
@@ -45,7 +45,7 @@ defineProps({
 
       <NuxtLink
         :to="`/product/${product.slug}`"
-        class="block text-sm font-semibold text-gray-900 hover:text-primary line-clamp-2"
+        class="text-sm font-semibold text-gray-900 hover:text-primary line-clamp-2"
       >
         {{ product.name }}
       </NuxtLink>

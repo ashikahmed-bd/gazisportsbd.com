@@ -9,7 +9,7 @@ export default defineNuxtConfig({
 
   modules: ['@nuxt/ui', '@nuxt/image', '@pinia/nuxt', 'pinia-plugin-unstorage/nuxt', '@nuxtjs/mdc'],
 
-  css: ['./app/assets/css/main.css'],
+  css: ['~/assets/css/main.css'],
 
   ui: {
     colorMode: false
